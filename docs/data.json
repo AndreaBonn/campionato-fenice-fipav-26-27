@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27T13:52:10.196601+00:00",
+  "updated_at": "2026-11-29T01:16:21.570007+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -320,12 +320,30 @@
       },
       "home_id": "231931",
       "away_id": "232656",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          13,
+          25
+        ],
+        [
+          8,
+          25
+        ],
+        [
+          10,
+          25
+        ]
+      ],
+      "referees": [
+        "Valveri Riccardo"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -2608,8 +2626,22 @@
   ],
   "standings": [
     {
-      "team_id": "232488",
+      "team_id": "232656",
       "pos": 1,
+      "played": 2,
+      "points": 6,
+      "won": 2,
+      "lost": 0,
+      "sets_won": 6,
+      "sets_lost": 0,
+      "points_for": 151,
+      "points_against": 85,
+      "set_ratio": 100.0,
+      "point_ratio": 1.7765
+    },
+    {
+      "team_id": "232488",
+      "pos": 2,
       "played": 1,
       "points": 3,
       "won": 1,
@@ -2620,20 +2652,6 @@
       "points_against": 38,
       "set_ratio": 100.0,
       "point_ratio": 1.9737
-    },
-    {
-      "team_id": "232656",
-      "pos": 2,
-      "played": 1,
-      "points": 3,
-      "won": 1,
-      "lost": 0,
-      "sets_won": 3,
-      "sets_lost": 0,
-      "points_for": 76,
-      "points_against": 54,
-      "set_ratio": 100.0,
-      "point_ratio": 1.4074
     },
     {
       "team_id": "232838",
@@ -2736,16 +2754,16 @@
     {
       "team_id": "231931",
       "pos": 10,
-      "played": 1,
+      "played": 2,
       "points": 0,
       "won": 0,
-      "lost": 1,
+      "lost": 2,
       "sets_won": 0,
-      "sets_lost": 3,
-      "points_for": 38,
-      "points_against": 75,
+      "sets_lost": 6,
+      "points_for": 69,
+      "points_against": 150,
       "set_ratio": 0.0,
-      "point_ratio": 0.5067
+      "point_ratio": 0.46
     }
   ],
   "notices": []
