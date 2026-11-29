@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:25:07.414681+00:00",
+  "updated_at": "2026-11-29T22:40:38.063502+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -410,12 +410,30 @@
       },
       "home_id": "230615",
       "away_id": "232642",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          23,
+          25
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ],
+      "referees": [
+        "Murgia Marco"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -437,12 +455,34 @@
       },
       "home_id": "232426",
       "away_id": "232488",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        3,
+        1
+      ],
+      "sets": [
+        [
+          21,
+          25
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          25,
+          11
+        ]
+      ],
+      "referees": [
+        "Pusceddu Piero Felice"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -2658,22 +2698,36 @@
       "point_ratio": 1.7765
     },
     {
-      "team_id": "232488",
+      "team_id": "232642",
       "pos": 2,
-      "played": 1,
-      "points": 3,
-      "won": 1,
+      "played": 2,
+      "points": 5,
+      "won": 2,
       "lost": 0,
-      "sets_won": 3,
-      "sets_lost": 0,
-      "points_for": 75,
-      "points_against": 38,
-      "set_ratio": 100.0,
-      "point_ratio": 1.9737
+      "sets_won": 6,
+      "sets_lost": 2,
+      "points_for": 185,
+      "points_against": 163,
+      "set_ratio": 3.0,
+      "point_ratio": 1.135
+    },
+    {
+      "team_id": "232426",
+      "pos": 3,
+      "played": 2,
+      "points": 4,
+      "won": 1,
+      "lost": 1,
+      "sets_won": 5,
+      "sets_lost": 4,
+      "points_for": 193,
+      "points_against": 174,
+      "set_ratio": 1.25,
+      "point_ratio": 1.1092
     },
     {
       "team_id": "232613",
-      "pos": 3,
+      "pos": 4,
       "played": 1,
       "points": 3,
       "won": 1,
@@ -2687,7 +2741,7 @@
     },
     {
       "team_id": "232838",
-      "pos": 4,
+      "pos": 5,
       "played": 1,
       "points": 3,
       "won": 1,
@@ -2700,32 +2754,18 @@
       "point_ratio": 1.1
     },
     {
-      "team_id": "232642",
-      "pos": 5,
-      "played": 1,
-      "points": 2,
-      "won": 1,
-      "lost": 0,
-      "sets_won": 3,
-      "sets_lost": 2,
-      "points_for": 110,
-      "points_against": 97,
-      "set_ratio": 1.5,
-      "point_ratio": 1.134
-    },
-    {
-      "team_id": "232426",
+      "team_id": "232488",
       "pos": 6,
-      "played": 1,
-      "points": 1,
-      "won": 0,
+      "played": 2,
+      "points": 3,
+      "won": 1,
       "lost": 1,
-      "sets_won": 2,
+      "sets_won": 4,
       "sets_lost": 3,
-      "points_for": 97,
-      "points_against": 110,
-      "set_ratio": 0.6667,
-      "point_ratio": 0.8818
+      "points_for": 139,
+      "points_against": 134,
+      "set_ratio": 1.3333,
+      "point_ratio": 1.0373
     },
     {
       "team_id": "229796",
@@ -2744,16 +2784,16 @@
     {
       "team_id": "230615",
       "pos": 8,
-      "played": 1,
+      "played": 2,
       "points": 0,
       "won": 0,
-      "lost": 1,
+      "lost": 2,
       "sets_won": 0,
-      "sets_lost": 3,
-      "points_for": 70,
-      "points_against": 77,
+      "sets_lost": 6,
+      "points_for": 136,
+      "points_against": 152,
       "set_ratio": 0.0,
-      "point_ratio": 0.9091
+      "point_ratio": 0.8947
     },
     {
       "team_id": "228968",
