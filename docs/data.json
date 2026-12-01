@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T22:40:38.063502+00:00",
+  "updated_at": "2026-12-01T22:39:24.163242+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -293,12 +293,34 @@
       },
       "home_id": "232613",
       "away_id": "229796",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        3,
+        1
+      ],
+      "sets": [
+        [
+          22,
+          25
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          25,
+          14
+        ]
+      ],
+      "referees": [
+        "Galici Massimiliano"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -2698,8 +2720,22 @@
       "point_ratio": 1.7765
     },
     {
-      "team_id": "232642",
+      "team_id": "232613",
       "pos": 2,
+      "played": 2,
+      "points": 6,
+      "won": 2,
+      "lost": 0,
+      "sets_won": 6,
+      "sets_lost": 1,
+      "points_for": 172,
+      "points_against": 124,
+      "set_ratio": 6.0,
+      "point_ratio": 1.3871
+    },
+    {
+      "team_id": "232642",
+      "pos": 3,
       "played": 2,
       "points": 5,
       "won": 2,
@@ -2713,7 +2749,7 @@
     },
     {
       "team_id": "232426",
-      "pos": 3,
+      "pos": 4,
       "played": 2,
       "points": 4,
       "won": 1,
@@ -2724,20 +2760,6 @@
       "points_against": 174,
       "set_ratio": 1.25,
       "point_ratio": 1.1092
-    },
-    {
-      "team_id": "232613",
-      "pos": 4,
-      "played": 1,
-      "points": 3,
-      "won": 1,
-      "lost": 0,
-      "sets_won": 3,
-      "sets_lost": 0,
-      "points_for": 75,
-      "points_against": 45,
-      "set_ratio": 100.0,
-      "point_ratio": 1.6667
     },
     {
       "team_id": "232838",
@@ -2770,16 +2792,16 @@
     {
       "team_id": "229796",
       "pos": 7,
-      "played": 0,
+      "played": 1,
       "points": 0,
       "won": 0,
-      "lost": 0,
-      "sets_won": 0,
-      "sets_lost": 0,
-      "points_for": 0,
-      "points_against": 0,
-      "set_ratio": null,
-      "point_ratio": null
+      "lost": 1,
+      "sets_won": 1,
+      "sets_lost": 3,
+      "points_for": 79,
+      "points_against": 97,
+      "set_ratio": 0.3333,
+      "point_ratio": 0.8144
     },
     {
       "team_id": "230615",
