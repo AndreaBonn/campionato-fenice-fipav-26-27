@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T22:39:24.163242+00:00",
+  "updated_at": "2026-12-02T21:38:32.743821+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -526,12 +526,30 @@
       },
       "home_id": "229796",
       "away_id": "232838",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        3,
+        0
+      ],
+      "sets": [
+        [
+          25,
+          8
+        ],
+        [
+          25,
+          11
+        ],
+        [
+          25,
+          22
+        ]
+      ],
+      "referees": [
+        "Melis Gabriele"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": [
@@ -2762,18 +2780,18 @@
       "point_ratio": 1.1092
     },
     {
-      "team_id": "232838",
+      "team_id": "229796",
       "pos": 5,
-      "played": 1,
+      "played": 2,
       "points": 3,
       "won": 1,
-      "lost": 0,
-      "sets_won": 3,
-      "sets_lost": 0,
-      "points_for": 77,
-      "points_against": 70,
-      "set_ratio": 100.0,
-      "point_ratio": 1.1
+      "lost": 1,
+      "sets_won": 4,
+      "sets_lost": 3,
+      "points_for": 154,
+      "points_against": 138,
+      "set_ratio": 1.3333,
+      "point_ratio": 1.1159
     },
     {
       "team_id": "232488",
@@ -2790,18 +2808,18 @@
       "point_ratio": 1.0373
     },
     {
-      "team_id": "229796",
+      "team_id": "232838",
       "pos": 7,
-      "played": 1,
-      "points": 0,
-      "won": 0,
+      "played": 2,
+      "points": 3,
+      "won": 1,
       "lost": 1,
-      "sets_won": 1,
+      "sets_won": 3,
       "sets_lost": 3,
-      "points_for": 79,
-      "points_against": 97,
-      "set_ratio": 0.3333,
-      "point_ratio": 0.8144
+      "points_for": 118,
+      "points_against": 145,
+      "set_ratio": 1.0,
+      "point_ratio": 0.8138
     },
     {
       "team_id": "230615",
