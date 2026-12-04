@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T01:05:51.294439+00:00",
+  "updated_at": "2026-12-04T13:53:45.056371+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -294,7 +294,7 @@
       "home_id": "232613",
       "away_id": "229796",
       "played": true,
-      "official": false,
+      "official": true,
       "sets_won": [
         3,
         1
@@ -343,7 +343,7 @@
       "home_id": "231931",
       "away_id": "232656",
       "played": true,
-      "official": false,
+      "official": true,
       "sets_won": [
         0,
         3
@@ -388,7 +388,7 @@
       "home_id": "228968",
       "away_id": "232613",
       "played": true,
-      "official": false,
+      "official": true,
       "sets_won": [
         0,
         3
@@ -433,7 +433,7 @@
       "home_id": "230615",
       "away_id": "232642",
       "played": true,
-      "official": false,
+      "official": true,
       "sets_won": [
         0,
         3
@@ -478,7 +478,7 @@
       "home_id": "232426",
       "away_id": "232488",
       "played": true,
-      "official": false,
+      "official": true,
       "sets_won": [
         3,
         1
@@ -527,7 +527,7 @@
       "home_id": "229796",
       "away_id": "232838",
       "played": true,
-      "official": false,
+      "official": true,
       "sets_won": [
         3,
         0
