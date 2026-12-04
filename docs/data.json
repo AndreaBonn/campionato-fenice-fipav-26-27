@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:38:32.743821+00:00",
+  "updated_at": "2026-12-04T01:05:51.294439+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -694,6 +694,36 @@
       "changes": []
     },
     {
+      "id": "13002256",
+      "number": "1180",
+      "round": 4,
+      "date": "2026-12-12",
+      "time": "17:00",
+      "starts_at": "2026-12-12T17:00:00+01:00",
+      "venue": {
+        "raw": "palazzetto via bresciano - VIA CARLO BRESCIANO - CORTOGHIANA",
+        "name": "palazzetto via bresciano",
+        "address": "VIA CARLO BRESCIANO",
+        "city": "CORTOGHIANA",
+        "lat": 39.2100237,
+        "lng": 8.4607007
+      },
+      "home_id": "232426",
+      "away_id": "232613",
+      "played": false,
+      "official": false,
+      "sets_won": null,
+      "sets": [],
+      "referees": [],
+      "referee_pending": true,
+      "live_url": null,
+      "poster": null,
+      "changes": [
+        "date",
+        "time"
+      ]
+    },
+    {
       "id": "13002259",
       "number": "1183",
       "round": 4,
@@ -737,33 +767,6 @@
       },
       "home_id": "232642",
       "away_id": "232488",
-      "played": false,
-      "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
-      "live_url": null,
-      "poster": null,
-      "changes": []
-    },
-    {
-      "id": "13002256",
-      "number": "1180",
-      "round": 4,
-      "date": "2026-12-13",
-      "time": "16:00",
-      "starts_at": "2026-12-13T16:00:00+01:00",
-      "venue": {
-        "raw": "palazzetto via bresciano - VIA CARLO BRESCIANO - CORTOGHIANA",
-        "name": "palazzetto via bresciano",
-        "address": "VIA CARLO BRESCIANO",
-        "city": "CORTOGHIANA",
-        "lat": 39.2100237,
-        "lng": 8.4607007
-      },
-      "home_id": "232426",
-      "away_id": "232613",
       "played": false,
       "official": false,
       "sets_won": null,
