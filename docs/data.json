@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T01:41:52.612661+00:00",
+  "updated_at": "2026-12-06T22:47:12.555330+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -759,12 +759,38 @@
       },
       "home_id": "232656",
       "away_id": "232426",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        2,
+        3
+      ],
+      "sets": [
+        [
+          25,
+          23
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "referees": [
+        "Schirru Ivano"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -2833,16 +2859,16 @@
     {
       "team_id": "232656",
       "pos": 3,
-      "played": 2,
-      "points": 6,
+      "played": 3,
+      "points": 7,
       "won": 2,
-      "lost": 0,
-      "sets_won": 6,
-      "sets_lost": 0,
-      "points_for": 151,
-      "points_against": 85,
-      "set_ratio": 100.0,
-      "point_ratio": 1.7765
+      "lost": 1,
+      "sets_won": 8,
+      "sets_lost": 3,
+      "points_for": 255,
+      "points_against": 195,
+      "set_ratio": 2.6667,
+      "point_ratio": 1.3077
     },
     {
       "team_id": "229796",
@@ -2861,16 +2887,16 @@
     {
       "team_id": "232426",
       "pos": 5,
-      "played": 2,
-      "points": 4,
-      "won": 1,
+      "played": 3,
+      "points": 6,
+      "won": 2,
       "lost": 1,
-      "sets_won": 5,
-      "sets_lost": 4,
-      "points_for": 193,
-      "points_against": 174,
-      "set_ratio": 1.25,
-      "point_ratio": 1.1092
+      "sets_won": 8,
+      "sets_lost": 6,
+      "points_for": 303,
+      "points_against": 278,
+      "set_ratio": 1.3333,
+      "point_ratio": 1.0899
     },
     {
       "team_id": "232488",
