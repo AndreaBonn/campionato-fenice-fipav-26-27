@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T22:47:12.555330+00:00",
+  "updated_at": "2026-12-10T19:43:13.248544+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -991,33 +991,6 @@
       "changes": []
     },
     {
-      "id": "13002262",
-      "number": "1186",
-      "round": 5,
-      "date": "2026-12-20",
-      "time": "17:00",
-      "starts_at": "2026-12-20T17:00:00+01:00",
-      "venue": {
-        "raw": "PAL. CUS C - VIA IS MIRRIONIS - CAGLIARI",
-        "name": "PAL. CUS C",
-        "address": "VIA IS MIRRIONIS",
-        "city": "CAGLIARI",
-        "lat": 39.2361766,
-        "lng": 9.1078729
-      },
-      "home_id": "229796",
-      "away_id": "232426",
-      "played": false,
-      "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
-      "live_url": null,
-      "poster": null,
-      "changes": []
-    },
-    {
       "id": "13002261",
       "number": "1185",
       "round": 5,
@@ -1043,6 +1016,35 @@
       "live_url": null,
       "poster": null,
       "changes": []
+    },
+    {
+      "id": "13002262",
+      "number": "1186",
+      "round": 5,
+      "date": "2026-12-20",
+      "time": "19:00",
+      "starts_at": "2026-12-20T19:00:00+01:00",
+      "venue": {
+        "raw": "PAL. CUS C - VIA IS MIRRIONIS - CAGLIARI",
+        "name": "PAL. CUS C",
+        "address": "VIA IS MIRRIONIS",
+        "city": "CAGLIARI",
+        "lat": 39.2361766,
+        "lng": 9.1078729
+      },
+      "home_id": "229796",
+      "away_id": "232426",
+      "played": false,
+      "official": false,
+      "sets_won": null,
+      "sets": [],
+      "referees": [],
+      "referee_pending": true,
+      "live_url": null,
+      "poster": null,
+      "changes": [
+        "time"
+      ]
     },
     {
       "id": "13002263",
