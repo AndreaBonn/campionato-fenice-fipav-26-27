@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:15:40.462576+00:00",
+  "updated_at": "2026-12-13T00:09:02.627053+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -812,12 +812,34 @@
       },
       "home_id": "232426",
       "away_id": "232613",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        3,
+        1
+      ],
+      "sets": [
+        [
+          25,
+          22
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          25,
+          11
+        ]
+      ],
+      "referees": [
+        "Uccheddu Sofia"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": [
@@ -842,12 +864,30 @@
       },
       "home_id": "230615",
       "away_id": "232656",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          22,
+          25
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ],
+      "referees": [
+        "Orgiano Francesca"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -869,12 +909,34 @@
       },
       "home_id": "232642",
       "away_id": "232488",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        3,
+        1
+      ],
+      "sets": [
+        [
+          25,
+          12
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          25,
+          22
+        ]
+      ],
+      "referees": [
+        "Melis Gabriele"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -2831,50 +2893,64 @@
   ],
   "standings": [
     {
-      "team_id": "232613",
-      "pos": 1,
-      "played": 3,
-      "points": 9,
-      "won": 3,
-      "lost": 0,
-      "sets_won": 9,
-      "sets_lost": 1,
-      "points_for": 247,
-      "points_against": 164,
-      "set_ratio": 9.0,
-      "point_ratio": 1.5061
-    },
-    {
       "team_id": "232642",
-      "pos": 2,
-      "played": 3,
-      "points": 8,
-      "won": 3,
+      "pos": 1,
+      "played": 4,
+      "points": 11,
+      "won": 4,
       "lost": 0,
-      "sets_won": 9,
-      "sets_lost": 2,
-      "points_for": 260,
-      "points_against": 216,
-      "set_ratio": 4.5,
-      "point_ratio": 1.2037
+      "sets_won": 12,
+      "sets_lost": 3,
+      "points_for": 351,
+      "points_against": 288,
+      "set_ratio": 4.0,
+      "point_ratio": 1.2188
     },
     {
       "team_id": "232656",
-      "pos": 3,
-      "played": 3,
-      "points": 7,
-      "won": 2,
+      "pos": 2,
+      "played": 4,
+      "points": 10,
+      "won": 3,
       "lost": 1,
-      "sets_won": 8,
+      "sets_won": 11,
       "sets_lost": 3,
-      "points_for": 255,
-      "points_against": 195,
-      "set_ratio": 2.6667,
-      "point_ratio": 1.3077
+      "points_for": 330,
+      "points_against": 260,
+      "set_ratio": 3.6667,
+      "point_ratio": 1.2692
+    },
+    {
+      "team_id": "232613",
+      "pos": 3,
+      "played": 4,
+      "points": 9,
+      "won": 3,
+      "lost": 1,
+      "sets_won": 10,
+      "sets_lost": 4,
+      "points_for": 324,
+      "points_against": 263,
+      "set_ratio": 2.5,
+      "point_ratio": 1.2319
+    },
+    {
+      "team_id": "232426",
+      "pos": 4,
+      "played": 4,
+      "points": 9,
+      "won": 3,
+      "lost": 1,
+      "sets_won": 11,
+      "sets_lost": 7,
+      "points_for": 402,
+      "points_against": 355,
+      "set_ratio": 1.5714,
+      "point_ratio": 1.1324
     },
     {
       "team_id": "229796",
-      "pos": 4,
+      "pos": 5,
       "played": 3,
       "points": 6,
       "won": 2,
@@ -2887,32 +2963,18 @@
       "point_ratio": 1.3713
     },
     {
-      "team_id": "232426",
-      "pos": 5,
-      "played": 3,
-      "points": 6,
-      "won": 2,
-      "lost": 1,
-      "sets_won": 8,
-      "sets_lost": 6,
-      "points_for": 303,
-      "points_against": 278,
-      "set_ratio": 1.3333,
-      "point_ratio": 1.0899
-    },
-    {
       "team_id": "232488",
       "pos": 6,
-      "played": 3,
+      "played": 4,
       "points": 3,
       "won": 1,
-      "lost": 2,
-      "sets_won": 5,
-      "sets_lost": 6,
-      "points_for": 232,
-      "points_against": 231,
-      "set_ratio": 0.8333,
-      "point_ratio": 1.0043
+      "lost": 3,
+      "sets_won": 6,
+      "sets_lost": 9,
+      "points_for": 304,
+      "points_against": 322,
+      "set_ratio": 0.6667,
+      "point_ratio": 0.9441
     },
     {
       "team_id": "232838",
@@ -2931,16 +2993,16 @@
     {
       "team_id": "230615",
       "pos": 8,
-      "played": 3,
+      "played": 4,
       "points": 3,
       "won": 1,
-      "lost": 2,
+      "lost": 3,
       "sets_won": 3,
-      "sets_lost": 7,
-      "points_for": 233,
-      "points_against": 245,
-      "set_ratio": 0.4286,
-      "point_ratio": 0.951
+      "sets_lost": 10,
+      "points_for": 298,
+      "points_against": 320,
+      "set_ratio": 0.3,
+      "point_ratio": 0.9313
     },
     {
       "team_id": "228968",
