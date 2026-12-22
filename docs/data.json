@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:55:15.664875+00:00",
+  "updated_at": "2026-12-22T02:09:33.124988+00:00",
   "source": {
     "name": "FIPAV Online",
     "url": "https://www.fipavonline.it"
@@ -1253,12 +1253,34 @@
       },
       "home_id": "228968",
       "away_id": "231931",
-      "played": false,
+      "played": true,
       "official": false,
-      "sets_won": null,
-      "sets": [],
-      "referees": [],
-      "referee_pending": true,
+      "sets_won": [
+        3,
+        1
+      ],
+      "sets": [
+        [
+          25,
+          14
+        ],
+        [
+          25,
+          11
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          25,
+          10
+        ]
+      ],
+      "referees": [
+        "Melis Gabriele"
+      ],
+      "referee_pending": false,
       "live_url": null,
       "poster": null,
       "changes": []
@@ -3135,32 +3157,32 @@
       "point_ratio": 0.8542
     },
     {
-      "team_id": "231931",
+      "team_id": "228968",
       "pos": 9,
-      "played": 4,
-      "points": 3,
+      "played": 5,
+      "points": 4,
       "won": 1,
-      "lost": 3,
-      "sets_won": 3,
-      "sets_lost": 9,
-      "points_for": 184,
-      "points_against": 271,
-      "set_ratio": 0.3333,
-      "point_ratio": 0.679
+      "lost": 4,
+      "sets_won": 5,
+      "sets_lost": 13,
+      "points_for": 314,
+      "points_against": 381,
+      "set_ratio": 0.3846,
+      "point_ratio": 0.8241
     },
     {
-      "team_id": "228968",
+      "team_id": "231931",
       "pos": 10,
-      "played": 4,
-      "points": 1,
-      "won": 0,
+      "played": 5,
+      "points": 3,
+      "won": 1,
       "lost": 4,
-      "sets_won": 2,
+      "sets_won": 4,
       "sets_lost": 12,
-      "points_for": 217,
-      "points_against": 321,
-      "set_ratio": 0.1667,
-      "point_ratio": 0.676
+      "points_for": 244,
+      "points_against": 368,
+      "set_ratio": 0.3333,
+      "point_ratio": 0.663
     }
   ],
   "notices": []
